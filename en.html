@@ -498,11 +498,12 @@ r.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest(
 .cnchips{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0 2px}
 .cnchip{border:1.5px solid #c9d3e3;background:#fff;color:#123B70;border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;cursor:pointer;font-family:inherit}
 .cnchip.on{background:#123B70;color:#fff;border-color:#123B70}
+.cnsel .wzh,.cnsel .wzgrid{display:none!important}
 .cnhint{margin:10px 2px 0;font-size:13px;color:#5a6a82;text-align:center}
 </style>
 <script>
 (function(){
-var LB={grp:{pt:"Property Tax",water:"Water Tax",waste:"Waste Fee",lic:"Licence",info:"Info"},sub:{catNew:"New Account",catMut:"Mutation",cat_pt:"Corrections",catNOC:"NOC",acctbox_pt:"Find Account",acctbox_all:"All Accounts by Mobile",ptbox:"Find PT Number",catWater:"Corrections",acctbox_water:"Find Account",catWaste:"Corrections",acctbox_swm:"Find Account",catLicense:"Application Info",licsrch:"Find Licence",licbox:"Fee & Code",catUseful:"Useful Info",catOnline:"Payment & Complaint",guide1:"Which Case Is Mine",reject1:"Rejection Reasons",catEWS:"EWS Certificate",sourcebox:"Where to Get Documents",officeinfo:"Office"},pick:"Now choose an option below",start:"Pick a topic above \u2014 everything else stays tucked away."};
+var LB={grp:{pt:"Property Tax",water:"Water Tax",waste:"Waste Fee",lic:"Licence",info:"Info"},sub:{catNew:"New Account",catMut:"Mutation",cat_pt:"Corrections",catNOC:"NOC",acctbox_pt:"Find Account",acctbox_all:"All Accounts by Mobile",ptbox:"Find PT Number",catWater:"Corrections",acctbox_water:"Find Account",catWaste:"Corrections",acctbox_swm:"Find Account",catLicense:"Application Info",licsrch:"Find Licence",licbox:"Fee & Code",catUseful:"Useful Info",catOnline:"Payment & Complaint",guide1:"Which Case Is Mine",reject1:"Rejection Reasons",catEWS:"EWS Certificate",sourcebox:"Where to Get Documents",officeinfo:"Office"},pick:"Choose from the options above",start:"Pick a topic above \u2014 everything else stays tucked away."};
 var IC={
 pt:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
 water:'<path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/>',
@@ -525,6 +526,7 @@ function render(){
  var aid=activeId(),ag=aid?groupOf(aid):null;if(ag)cur=ag;
  [].forEach.call(row.children,function(b){b.classList.toggle('on',b.getAttribute('data-k')===cur)});
  chips.innerHTML='';
+ document.body.classList.toggle('cnsel',!!cur);
  if(!cur){chips.style.display='none';hint.style.display='block';hint.textContent=LB.start;return}
  var g=G.filter(function(x){return x.k===cur})[0];
  g.s.forEach(function(id){
@@ -2672,7 +2674,7 @@ window.LICWIZ={state:function(){return st},shareText:shareText};
   <footer>
     This page is for information only. Additional documents may be asked for depending on the circumstances of the case.
     To check the status of an application, use your PT number on the <a href="https://enagarpalika.mp.gov.in/home" target="_blank" rel="noopener" style="color:var(--soft);text-decoration:underline;font-weight:700">e-palika website</a>.
-  <p class="verline" style="margin:12px 0 0;font-size:12.5px;color:var(--soft);text-align:center">Version 2.43 &middot; Last updated: 28 November 2026</p>
+  <p class="verline" style="margin:12px 0 0;font-size:12.5px;color:var(--soft);text-align:center">Version 2.44 &middot; Last updated: 28 November 2026</p>
   <p style="margin:14px 0 0;font-size:12.5px;color:var(--soft);text-align:center">Concept and development: <b style="color:var(--ink)">Tarun Parashar</b>, Revenue Department, Indore Municipal Corporation</p>
 
   </footer>
