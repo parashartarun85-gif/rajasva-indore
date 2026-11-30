@@ -546,7 +546,7 @@ function build(){
   var any=g.s.some(function(id){return !!tile(id)});if(!any)return;
   var b=document.createElement('button');b.type='button';b.className='cnb';b.setAttribute('data-k',g.k);b.style.setProperty('--cc',COL[g.k]);
   b.innerHTML='<span class="ci" style="background:'+COL[g.k]+'"><svg viewBox="0 0 24 24" aria-hidden="true">'+IC[g.k]+'</svg></span><span class="cl">'+LB.grp[g.k]+'</span>';
-  b.onclick=function(){cur=(cur===g.k?null:g.k);render();setTimeout(reveal,80)};row.appendChild(b)});
+  b.onclick=function(){var bk=document.querySelector('#fbar .fb-back');if(bk&&activeId())bk.click();cur=(cur===g.k?null:g.k);render();setTimeout(reveal,80)};row.appendChild(b)});
  row.style.gridTemplateColumns='repeat('+Math.max(1,row.children.length)+',1fr)';
 }
 function init(){
@@ -2678,7 +2678,7 @@ window.LICWIZ={state:function(){return st},shareText:shareText};
   <footer>
     This page is for information only. Additional documents may be asked for depending on the circumstances of the case.
     To check the status of an application, use your PT number on the <a href="https://enagarpalika.mp.gov.in/home" target="_blank" rel="noopener" style="color:var(--soft);text-decoration:underline;font-weight:700">e-palika website</a>.
-  <p class="verline" style="margin:12px 0 0;font-size:12.5px;color:var(--soft);text-align:center">Version 2.45 &middot; Last updated: 29 November 2026</p>
+  <p class="verline" style="margin:12px 0 0;font-size:12.5px;color:var(--soft);text-align:center">Version 2.46 &middot; Last updated: 29 November 2026</p>
   <p style="margin:14px 0 0;font-size:12.5px;color:var(--soft);text-align:center">Concept and development: <b style="color:var(--ink)">Tarun Parashar</b>, Revenue Department, Indore Municipal Corporation</p>
 
   </footer>
