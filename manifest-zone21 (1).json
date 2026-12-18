@@ -1,0 +1,24 @@
+{
+  "id": "/zone21.html",
+  "name": "ज़ोन 21 खोज",
+  "short_name": "ज़ोन 21",
+  "start_url": "zone21.html",
+  "scope": "zone21.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#12653F",
+  "icons": [
+    {
+      "src": "icon-zone21-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-zone21-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
