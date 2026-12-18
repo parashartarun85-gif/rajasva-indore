@@ -1,0 +1,14 @@
+{
+  "id": "/index.html",
+  "name": "\u0930\u093e\u091c\u0938\u094d\u0935 \u0935\u093f\u092d\u093e\u0917 \u0916\u094b\u091c",
+  "short_name": "\u0930\u093e\u091c\u0938\u094d\u0935 \u0935\u093f\u092d\u093e\u0917",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#14213A",
+  "icons": [
+    { "src": "icon-city-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-city-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

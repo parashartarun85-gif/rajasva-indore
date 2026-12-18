@@ -89,10 +89,12 @@
       box-shadow:0 3px 10px rgba(18,101,63,.3)}
   .dl.off{background:var(--field);color:var(--soft);font-weight:500;font-size:13.5px;box-shadow:none}
 
-  .lang{display:inline-block;margin:12px 0 0;padding:9px 18px;
-        border-radius:20px;color:#fff;text-decoration:none;font-weight:700;font-size:14px;
-        background:linear-gradient(135deg,#123B70,#1B5FA8);
+  .langtog{display:inline-flex;margin:12px 0 0;padding:4px;gap:2px;
+        border-radius:20px;background:linear-gradient(135deg,#123B70,#1B5FA8);
         box-shadow:0 3px 8px rgba(18,59,112,.3)}
+  .langtog a,.langtog span{display:inline-block;padding:7px 15px;border-radius:16px;
+        text-decoration:none;font-weight:700;font-size:13px;color:#BFD3EA}
+  .langtog span.on{background:#F0A93B;color:#14213A}
   .pt{border-radius:10px;margin:26px 0 0;overflow:hidden;
       box-shadow:0 4px 14px rgba(20,33,58,.16);
       background:linear-gradient(155deg,#0F3D66 0%,#14213A 100%)}
@@ -388,7 +390,7 @@
     <h1>Mutation, New Account and Corrections &#8212; Required Documents</h1>
     <p>Revenue Department &middot; Indore Municipal Corporation</p><!--TOP-START--><style>
 .topbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 0}
-.topbar .lang{margin:0!important}
+.topbar .langtog{margin:0!important}
 .fszrow{display:inline-flex;gap:6px;align-items:center}
 .fszwrap{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
 .fszcap{font-size:12px;font-weight:700;color:var(--soft,#5a6b85);padding-left:4px}
@@ -400,7 +402,7 @@
 .wrap .acc>summary::before{content:'';flex:none;width:22px}
 .topbar{justify-content:space-between}
 @media print{.wrap{zoom:1!important}.topbar .fszrow,.topbar .fszcap{display:none}}
-</style><div class="topbar"><div class="fszwrap"><div class="fszrow" id="fszrow"><button type="button" data-z="1" aria-label="normal text size">A</button><button type="button" data-z="1.18" aria-label="larger text">A+</button><button type="button" data-z="1.36" aria-label="largest text">A++</button></div><div class="fszcap">Change text size</div></div><a class="lang" href="index.html" style="background:#123B70">&#2361;&#2367;&#2344;&#2381;&#2342;&#2368;</a></div><script>(function(){var w=document.querySelector('.wrap'),r=document.getElementById('fszrow');if(!w||!r)return;
+</style><div class="topbar"><div class="fszwrap"><div class="fszrow" id="fszrow"><button type="button" data-z="1" aria-label="normal text size">A</button><button type="button" data-z="1.18" aria-label="larger text">A+</button><button type="button" data-z="1.36" aria-label="largest text">A++</button></div><div class="fszcap">Change text size</div></div><div class="langtog"><a href="index.html" target="_top">&#2361;&#2367;&#2306;</a><span class="on">EN</span></div></div><script>(function(){var w=document.querySelector('.wrap'),r=document.getElementById('fszrow');if(!w||!r)return;
 function set(z,save){w.style.zoom=(z==='1')?'':z;[].forEach.call(r.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-z')===z?'true':'false')});if(save){try{localStorage.setItem('fsz',z)}catch(e){}}}
 var s='1';try{s=localStorage.getItem('fsz')||'1'}catch(e){}set(['1','1.18','1.36'].indexOf(s)<0?'1':s,false);
 r.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button');if(b)set(b.getAttribute('data-z'),true)})})();</script><!--TOP-END-->
